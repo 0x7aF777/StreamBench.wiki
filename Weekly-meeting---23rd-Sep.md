@@ -19,3 +19,4 @@ Setup the environment to all node if possible
 Make a plan with milestones
 Get familiar with Latex, [Bibdesk](http://bibdesk.sourceforge.net/)
 Setup experiment cluster and install softwares
+Run sample application with Kafka + Real time stream system(Spark, Storm, Flink)
