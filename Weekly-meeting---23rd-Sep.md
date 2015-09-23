@@ -24,7 +24,7 @@ Use Latex(Bibdesk) to write literature review and thesis
 Make a plan with work milestones  
 Get familiar with Latex, [Bibdesk](http://bibdesk.sourceforge.net/)  
 Setup experiment cluster and install softwares  
-Run sample application with Kafka + Real time stream system(Spark, Storm, Flink)  
+Run sample application with Kafka + Real time stream system(Spark, Storm, Flink)
 ### Open questions
 What kind of data model would be used in the benchmark system?
 What kind of workload would be run in the benchmark?  
