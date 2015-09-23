@@ -13,3 +13,8 @@ Setup the environment to all node if possible
    Optimize for our experiment cluster
 4. How do we desigon data model and workload model for our benchmark system?
    Data generator
+
+#### Following work
+30-40 references
+Make a plan with milestones
+Get familiar with Latex, [Bibdesk](http://bibdesk.sourceforge.net/)
