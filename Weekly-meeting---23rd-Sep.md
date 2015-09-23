@@ -15,6 +15,7 @@ A346, CS building
    
 5. Which version of real time stream system will be benchmarked?  
    Answer:  Latest release version
+
 ### Discusses and decisions
 Data model, generator  
 Install all software in each node, run each real time stream processing software separately  
