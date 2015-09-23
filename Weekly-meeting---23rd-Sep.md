@@ -1,4 +1,4 @@
-![graph 1](https://www.dropbox.com/s/o7c003xtfdhbaza/img077.jpg?dl=0)####Time:
+####Time:
 2pm to 3 pm, 23/09/2015
 #### Address:
 A346, CS building
@@ -24,4 +24,4 @@ Get familiar with Latex, [Bibdesk](http://bibdesk.sourceforge.net/)
 Setup experiment cluster and install softwares  
 Run sample application with Kafka + Real time stream system(Spark, Storm, Flink)
 
-![Meeting graph 1](/s/o7c003xtfdhbaza/img077.jpg?dl=0)
+![Meeting graph 1](https://www.dropbox.com/s/o7c003xtfdhbaza/img077.jpg?dl=0)
