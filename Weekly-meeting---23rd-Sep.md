@@ -18,3 +18,4 @@ Setup the environment to all node if possible
 30-40 references
 Make a plan with milestones
 Get familiar with Latex, [Bibdesk](http://bibdesk.sourceforge.net/)
+Setup experiment cluster and install softwares
