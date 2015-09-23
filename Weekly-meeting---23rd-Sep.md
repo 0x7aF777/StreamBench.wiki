@@ -24,4 +24,4 @@ Get familiar with Latex, [Bibdesk](http://bibdesk.sourceforge.net/)
 Setup experiment cluster and install softwares  
 Run sample application with Kafka + Real time stream system(Spark, Storm, Flink)
 
-![](https://drive.google.com/open?id=0B31eMJb6KW5yclh4a0tnRzg5Q2s)
+![Meeting graph 1](https://drive.google.com/open?id=0B31eMJb6KW5yclh4a0tnRzg5Q2s)
