@@ -13,8 +13,8 @@ A346, CS building
    Optimize for our experiment cluster
 4. How do we desigon data model and workload model for our benchmark system?
    Data generator
-5. Which version of real time stream system will be benchmarked?
-   Latest release version
+5. Which version of real time stream system will be benchmarked?  
+   Latest release version  
 #### Discusses
 Dta model, generator  
 Install all software in one node, run each separately
