@@ -14,8 +14,8 @@ A346, CS building
 4. How do we design data model and workload model for our benchmark system?
    
 5. Which version of real time stream system will be benchmarked?  
-   Answer:  Latest release version  
-#### Discusses and decisions
+   Answer:  Latest release version
+### Discusses and decisions
 Data model, generator  
 Install all software in each node, run each real time stream processing software separately  
 Use Latex(Bibdesk) to write literature review and thesis  
