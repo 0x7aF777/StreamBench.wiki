@@ -14,8 +14,11 @@ Setup the environment to all node if possible
 4. How do we desigon data model and workload model for our benchmark system?
    Data generator
 
+#### Discusses
+Dta model, generator  
+Install all software in one node, run each separately
 #### Following work
-30-40 references  
+30-40 references, include benchmark(graph benchmark), performance analysis(blog)     
 Make a plan with milestones  
 Get familiar with Latex, [Bibdesk](http://bibdesk.sourceforge.net/)  
 Setup experiment cluster and install softwares  
