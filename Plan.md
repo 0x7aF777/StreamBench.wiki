@@ -7,7 +7,7 @@
 
 ## Plan
 #### October
-Literature review -- second version and final version 
+Literature review -- second version and final version   
 Learn the architecture, main configures of Spark, Storm and Flink  
 Survey common features supported by these real-time streaming system, design benchmark workloads   
 
