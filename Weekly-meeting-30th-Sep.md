@@ -16,3 +16,5 @@ A346, CS building
 1. Literature review -- 30-40 references, include benchmark(graph benchmark), performance analysis(paper or blog)     
 1. Extract common API and features 
 
+![architecture](https://github.com/wangyangjun/wangyangjun.github.io/blob/master/images/meeting/20150930-1.jpg)
+![Plan](https://github.com/wangyangjun/wangyangjun.github.io/blob/master/images/meeting/20150930-2.jpg)
