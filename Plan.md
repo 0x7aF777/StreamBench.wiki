@@ -7,21 +7,28 @@
 
 ## Plan
 #### October
-Literature review -- second version and final version   
-Learn the architecture, main configures of Spark, Storm and Flink  
-Survey common features supported by these real-time streaming system, design benchmark workloads   
+1. Literature review -- second version and final version(parallel)  
+1. Extract common API, features supported by Spark, Storm, Flink and Samaza(2 weeks)  
+1. Benchmark workloads design(1 week)  
+1. Tuning framework(1 week)    
 
 #### November
-Data model and generator design and implementation  
-Setup benchmark system development environment  
-Implement benchmark system main framework  
+1. Data model and generator design and implementation(2 weeks)  
+1. Benchmark implementation(2 weeks)  
 
-#### December
-Benchmark system implementation  
+### Milestone -- Benchmark V1:
+1. generate data  
+1. run 1 or 2 use cases on all real-time streaming systems  
+1. know which parameters to tune  
+
+#### December 
+###### Iterative design and implementation  
+1. Design P2(2 weeks)  
+1. Implementation P2(2 weeks)    
 
 #### January
-Benchmark system implementation  
-Experiments and analysis results  
+1. Polish implementation(1 week)    
+1. Run experiments and analysis results(3 weeks)    
 
 #### February(half month)
 Write thesis  
