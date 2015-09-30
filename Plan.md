@@ -7,25 +7,26 @@
 
 ## Plan
 #### October
-Literature review -- second version  
+Literature review -- second version and final version 
 Learn the architecture, main configures of Spark, Storm and Flink  
-Survey common features supported by these real-time streaming system  
-Setup benchmark system development environment  
+Survey common features supported by these real-time streaming system, design benchmark workloads   
+
 #### November
-Implement benchmark system main framework  
 Data model and generator design and implementation  
-Literature review -- third version  
+Setup benchmark system development environment  
+Implement benchmark system main framework  
 
 #### December
 Benchmark system implementation  
 
 #### January
-Experiments  
+Benchmark system implementation  
+Experiments and analysis results  
 
 #### February(half month)
-Write thesis
+Write thesis  
 
 #### March
-Write thesis
+Thesis written and modification  
 
 
