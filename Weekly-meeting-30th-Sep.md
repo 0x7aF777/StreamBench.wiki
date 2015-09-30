@@ -1,20 +1,11 @@
 ####Time:
-2pm to 3 pm, 23/09/2015
+2pm to 3 pm, 20/09/2015
 #### Address:
 A346, CS building
-#### Prepared questions:
-1. When should we setup the test environment?
-   The benchmark framework is not ready yet. We could write scripts to install softwares automatically. When it is ready to do benchmark, we could launch instances very quickly. It means that we donot need launch 10-20 small instances at this moment.  
-   Answer:  Setup the environment to all node if possible
-2. Which real-time stream software we will benchmark and the corresponding version?
-   For spark, do we benchmark Spark Standalone, Spark-Mesos or Spark-YARN?  
-   Answer:  Stand alone
-3. Do we need optimize the real-time software configure?
-   Answer:  Optimize for our experiment cluster, such as configure to corresponding cores  
-4. How do we design data model and workload model for our benchmark system?
-   
-5. Which version of real time stream system will be benchmarked?  
-   Answer:  Latest release version
+#### Works during last week:
+Got familiar with bibliography
+Setup experiment cluster with zookeeper, Spark, Storm, Flink, Kafka   
+
 
 ### Discusses and decisions
 Data model, generator  
