@@ -17,4 +17,4 @@ A346, CS building
 1. Extract common API and features 
 
 ![architecture](https://github.com/wangyangjun/wangyangjun.github.io/blob/master/images/meeting/20150930-1.jpg)
-![Plan](https://github.com/wangyangjun/wangyangjun.github.io/blob/master/images/meeting/20150930-2.jpg)
+![Plan](https://github.com/wangyangjun/wangyangjun.github.io/blob/master/images/meeting/20150930-2.JPG)
