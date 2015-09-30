@@ -30,5 +30,5 @@ Run sample application with Kafka + Real time stream system(Spark, Storm, Flink)
 What kind of data model would be used in the benchmark system?
 What kind of workload would be run in the benchmark?  
 Common functionality of real time stream system, like WordCount, Join, Window. Any more?  
-![Meeting graph 1](https://github.com/wangyangjun/RealtimeStreamBenchmark/blob/master/images/img077.jpg)
-![Meeting graph 2](https://github.com/wangyangjun/RealtimeStreamBenchmark/blob/master/images/img078.jpg)
+![Meeting graph 1](https://github.com/wangyangjun/wangyangjun.github.io/blob/master/images/meeting/20150923-1.jpg)
+![Meeting graph 2](https://github.com/wangyangjun/wangyangjun.github.io/blob/master/images/meeting/20150923-2.jpg)
