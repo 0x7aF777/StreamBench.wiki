@@ -1,0 +1,1 @@
+Ganglia [37], Collectd [13] could be use to monitor and visualize cluster server.
