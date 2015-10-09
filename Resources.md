@@ -1,1 +1,2 @@
-Ganglia [37], Collectd [13] could be use to monitor and visualize cluster server.
+Ganglia [37], Collectd [13] could be use to monitor and visualize cluster server.  
+Among graph-processing platforms, increasing the number of computing cores in some platforms may lead to worse performance, especially for small graphs\cite{guo2014well}. How about real-time stream system?  
