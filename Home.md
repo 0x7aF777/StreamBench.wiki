@@ -13,7 +13,7 @@ map, flatMap, filter, reduce, fold, union, groupBy, window
 
 #### Storm
 https://github.com/longdafeng/storm-examples   
-sequence-split-merge 
+sequence-split-merge  
 1.1 how to do rpc  
 1.2 split one stream  
 1.3 merge two stream
