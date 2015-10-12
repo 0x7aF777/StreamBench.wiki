@@ -26,3 +26,9 @@ Message Passing: A Samza job which consumes messages from a source topic and tho
 Key Counting with In-Memory State Store: A Samza job which processes incoming messages and stores the results in the built in In-memory store.  
 Key Counting with RocksDB State Store: A Samza job which processes incoming messages and stores the results in a RocksDB (local disk based) store.  
 Key Counting with RocksDB State Store and Persistent Changelog: A Samza job which processes incoming messages and stores the results in a RocksDB store which is backed up with a Kafka based Changelog Topic.  
+
+#### datasets
+http://cnets.indiana.edu/groups/nan/webtraffic/click-dataset/  
+
+Wikipedia clickstream data, uncompress around 2.5GB
+http://datahub.io/dataset/wikipedia-clickstream  
