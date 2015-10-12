@@ -18,3 +18,11 @@ sequence-split-merge
 1.2 split one stream  
 1.3 merge two stream
 
+#### Samza
+Scenarios For Benchmarking Samza  
+The following tests were run on the Samza 0.9 release. The benchmark Samza jobs cover four typical Samza scenarios:  
+
+Message Passing: A Samza job which consumes messages from a source topic and those messages are immediately written to a destination topic.  
+Key Counting with In-Memory State Store: A Samza job which processes incoming messages and stores the results in the built in In-memory store.  
+Key Counting with RocksDB State Store: A Samza job which processes incoming messages and stores the results in a RocksDB (local disk based) store.  
+Key Counting with RocksDB State Store and Persistent Changelog: A Samza job which processes incoming messages and stores the results in a RocksDB store which is backed up with a Kafka based Changelog Topic.  
