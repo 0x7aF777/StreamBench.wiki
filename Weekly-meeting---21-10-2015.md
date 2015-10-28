@@ -13,7 +13,7 @@ A325, CS building
 
  
 #### Following work
-1. Implement workload operator API APIs  
+1. Implement workload operator APIs  
 1. Survey Spark task parallel setting       
 
  
