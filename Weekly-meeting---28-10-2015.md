@@ -9,8 +9,8 @@ A348, CS building
 1. Survey Apache Commons Math DataGenerator   
 
 ### Discusses and decisions
-1. Only several operators on Flink Grouped Streaming  
-Do Flatmap operator on grouped streaming first     
+1. Only reduce/flatMap operators support for Flink Grouped Streaming  
+Do Flatmap operator(map to it self) on grouped streaming first     
 1. Normal-Zipf distributions test data generation      
 1. Skip Samza in the first version Benchmark      
 1. Flink stream mapPartation operator support  
