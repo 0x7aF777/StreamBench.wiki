@@ -3,8 +3,7 @@
 #### Address:
 A328, CS building
 #### Works during last week:
-1. Finish the implementation of Workload operator API(except Window and Join) for frameworks: Spark, Storm and Flink  
-1. Implement first version test data generator      
+1. Finish the implementation of Workload operator API(except Window and Join) for frameworks: Spark, Storm and Flink    
 1. Survey Flink Storm Compatibility     
 1. Implement first version WordCount test data generator     
 
