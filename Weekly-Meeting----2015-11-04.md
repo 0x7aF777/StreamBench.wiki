@@ -8,7 +8,7 @@ A328, CS building
 1. Implement first version WordCount test data generator     
 
 ### Discusses and decisions   
-1. Survey Flink shuffle().window().reduce()      
+1. Survey Flink shuffle().window().reduce()-- it doesn't support, must be grouped datastream       
 1. Implement high lever API reduceByKeyAndwindow instead        
 1. Window/slide supports  
  
