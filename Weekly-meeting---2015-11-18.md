@@ -1,7 +1,7 @@
 ####Time:
-3pm to 4:30pm, 11/11/2015
+3pm to 4:30pm, 2015/11/18
 #### Address:
-A328, CS building
+A328/A351, CS building
 #### Works during last week:
 1. Use binary tree in storm window      
 1. Implemented Window/Slide cumulative in Storm        
