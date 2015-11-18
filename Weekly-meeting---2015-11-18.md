@@ -1,5 +1,5 @@
 ####Time:
-3pm to 4:30pm, 2015/11/18
+3:00pm to 4:00pm, 2015/11/18
 #### Address:
 A328/A351, CS building
 #### Works during last week:
