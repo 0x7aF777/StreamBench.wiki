@@ -8,3 +8,4 @@ Weekly Meetings
 * [Weekly-meeting---04/11/2015](https://github.com/wangyangjun/RealtimeStreamBenchmark/wiki/Weekly-Meeting----2015-11-04)  
 * [Weekly-meeting---11/11/2015](https://github.com/wangyangjun/RealtimeStreamBenchmark/wiki/Weekly-meeting---2015-11-11)  
 * [Weekly-meeting---18/11/2015](https://github.com/wangyangjun/RealtimeStreamBenchmark/wiki/Weekly-meeting---2015-11-18)  
+* [Weekly-meeting---02/12/2015](https://github.com/wangyangjun/RealtimeStreamBenchmark/wiki/Weekly-meeting---2015-12-02)  
