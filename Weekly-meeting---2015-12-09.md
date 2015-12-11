@@ -20,3 +20,4 @@ A351, CS building
 1. Implement performance logging statistic(hint:window percentage);       
 1. Implement first version test with whole test flow;         
    
+It seems that in most API of spark streaming it is impossible to know that which record is the last one of current mini-batch.
