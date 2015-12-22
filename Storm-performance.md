@@ -42,3 +42,6 @@ Emit of spout:
 120s	321080  316640  
 150s	413260  436660  
 180s	495200  503540
+
+
+About latency, in ack case, skewed data could case throughput and latency of a certain node are both very heigh.  
