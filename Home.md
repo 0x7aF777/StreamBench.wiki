@@ -3,11 +3,13 @@ Welcome to the RealtimeStreamBenchmark wiki!
 ### Workloads
 WordCount, Grouping WordCount -- uniform data and skewed data   
 
- 
+
+### WordCount
 Skewed data:
 Throughput of reading from each partition of Kafka  
 Throughput of each node  
 
+For **Storm** ack enabled, make bolts line short doesn't help a lot.  
 ### Advertisement click
 Data generator, adv generated in main threads and click wait in sub threads  
 
